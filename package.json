@@ -1,0 +1,17 @@
+{
+  "name": "turbo-moto-rush",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turbo Moto Rush — 3D motorcycle racing in the browser (Three.js, 16 routes, 4 boss haulers)",
+  "scripts": {
+    "start": "python tools/start.py",
+    "build": "python tools/build_web.py",
+    "audio": "python tools/gen_audio.py",
+    "images": "python tools/prep_images.py",
+    "verify": "node tools/verify.cjs",
+    "i18n": "node tools/i18n-audit.mjs",
+    "shot": "node tools/capture.cjs",
+    "gif": "node tools/capture_gif.cjs"
+  }
+}

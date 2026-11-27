@@ -1,0 +1,23 @@
+Turbo Moto Rush — Game Info (English)
+====================================
+
+Title:
+Turbo Moto Rush — Free 3D Motorcycle Racing Game
+
+Category:
+Racing > Motorcycle / Bike Racing (3D · Arcade · Driving · Highway · Single-player)
+
+TAGS:
+Turbo Moto Rush, motorcycle game, moto racer, bike racing game, 3D motorcycle game, highway racer 3D, free browser racing game, no download moto game, browser moto racer, online motorcycle race, three.js game, WebGL racing game, arcade racing game, street bike game, nitro boost racing, near miss combo game, boss fight racing, endless sprint racing, singleplayer racing game, keyboard racing game, bike garage upgrade, superbike game, traffic dodging game, racing game no install, motorcycle highway simulator, bike racing 3D free, html5 game, pipy games
+
+Short Description:
+Turbo Moto Rush is a free 3D arcade motorcycle racer that runs straight in your browser — no download, no launcher, no account. Ride a four-lane highway at up to 401 km/h, threading between sedans, SUVs, vans, trucks and buses, and every car you scrape past at full lean pays a near miss that feeds an x8 combo multiplier and your wallet. Sixteen original routes mix time-trials, head-to-head races against five tiers of AI bikers, and four boss fights against giant armoured haulers you beat by overtaking them clean while ramming their armour with nitro. Cash buys five bikes and four upgrade tracks, and when the campaign's done, Endless Sprint keeps generating traffic that thickens every 900 metres.
+
+How to Play:
+Keyboard only, and that's the whole point — the input contract is identical for every rider. Hold W (or Up) to throttle, steer with A/D or the arrows, and tap Shift for a nitro burst that multiplies top speed by 1.42. Space slide-brakes into tight corners, R restarts the route, and Esc or P pauses. There are no touch controls and no gamepad; on a phone you'll get a "Keyboard required" notice.
+
+The money is in the gaps. Scrape past a car closer than 2.35 m at speed and you bank a NEAR MISS worth 12 cash — each stack raises every payout by 25% up to x8, and the combo window only lasts 2.4 seconds, so the multiplier rewards riding into denser traffic, not away from it. Each stack also refunds nitro, which is what makes a hot streak self-sustaining. Traffic runs from 8 cars on route 1 up to 20 by route 15, and the mix shifts from sedans toward vans, 12.5 m trucks and 11.4 m buses, with social vehicles changing lanes 14% of the time.
+
+Sixteen routes rotate between three goal types — DISTANCE (cover the route before the clock dies), POSITION (finish top 3 against AI rivals) and BOSS (down an armoured hauler by landing clean overtakes, front-on only). Routes 4, 8, 12 and 16 put a wall of armour in front of you: Iron Convoy, Dock Crusher, Canyon Slam and finally Neon Leviathan, a 19 m long beast at 85% of your top speed. You don't shoot these — you overtake them the required 3 or 4 times, and hammer their armour bar with a nitro hit at over about 122 km/h, at the cost of some of your own bike.
+
+Beat routes to bank cash — near-miss combos and leftover clock time are the big earners — then spend it in the Garage. Five bikes with real handling differences unlock as you progress, from the Commuter 250 up to the Concept X (401 km/h, brutal speed, weakest brakes in the game), and four permanent upgrade tracks — engine, tyres, frame armour and nitro — apply to every bike you own. When the campaign's done, drop into Endless Sprint and hunt a personal best: no finish line, no time limit, traffic just keeps thickening until three wipeouts send you back to the shop.

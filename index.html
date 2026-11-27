@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Turbo Moto Rush — Free 3D Motorcycle Racing in Your Browser</title>
+  <meta name="description" content="Turbo Moto Rush is a free 3D motorcycle racing game that runs in your browser. Weave 16 traffic-heavy routes at 400 km/h, chain near-miss combos, and wreck four armoured boss haulers. No download, no install — just ride." />
+  <meta name="keywords" content="turbo moto rush, free motorcycle game, 3d bike racing browser game, moto racing no download, highway lane weaving game, boss truck racing, three.js racing game, play motorcycle racing online, 摩托赛车 网页游戏" />
+  <meta name="theme-color" content="#0b0f16" />
+  <meta name="author" content="Pipy Games" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://pipygames.com/games/turbo-moto-rush/" />
+
+  <!-- Open Graph / 社媒分享预览 -->
+  <meta property="og:type" content="game" />
+  <meta property="og:site_name" content="Pipy Games" />
+  <meta property="og:url" content="https://pipygames.com/games/turbo-moto-rush/" />
+  <meta property="og:title" content="Turbo Moto Rush — 16 Routes, 4 Boss Haulers, Zero Downloads" />
+  <meta property="og:description" content="400 km/h on the wrong lanes. Chain near misses for combos, dodge traffic, and put four armoured haulers on the floor. Free in your browser." />
+  <meta property="og:image" content="assets/images/thumbnail.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Turbo Moto Rush — Free 3D Browser Motorcycle Racing" />
+  <meta name="twitter:description" content="Lane-weave at 400 km/h, bank near-miss combos, wreck the boss haulers. Plays instantly in your browser." />
+  <meta name="twitter:image" content="assets/images/thumbnail.png" />
+
+  <link rel="icon" href="assets/images/emblem.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/images/emblem.png" />
+  <link rel="preload" as="image" href="assets/images/thumbnail.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="src/sdk/sdk-styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Turbo Moto Rush",
+    "url": "https://pipygames.com/games/turbo-moto-rush/",
+    "description": "Free 3D motorcycle racing game in the browser: 16 routes, 4 armoured boss haulers, near-miss combo economy.",
+    "genre": ["Racing", "Arcade", "Endless runner"],
+    "playMode": "SinglePlayer",
+    "applicationCategory": "Game",
+    "operatingSystem": "Web browser",
+    "inLanguage": "en, zh",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
+  <!-- 3D 画布（唯一渲染目标） -->
+  <canvas id="game-canvas"></canvas>
+
+  <!-- 所有 DOM 界面由 src/ui/ui.js 生成并挂到这里 -->
+  <div id="ui"></div>
+
+  <!-- 移动端触屏操作层（桌面自动隐藏） -->
+  <div id="touch" class="touch-layer hidden">
+    <div class="t-col left">
+      <button class="t-btn" data-act="left" aria-label="Lean left">◀</button>
+      <button class="t-btn" data-act="right" aria-label="Lean right">▶</button>
+    </div>
+    <div class="t-col right">
+      <button class="t-btn wide" data-act="nitro" data-i18n="touch_nitro">NITRO</button>
+      <button class="t-btn" data-act="brake" data-i18n="touch_brake">BRAKE</button>
+      <button class="t-btn big" data-act="throttle" data-i18n="touch_gas">GAS</button>
+    </div>
+  </div>
+
+  <!-- 致命错误兜底（模块加载失败 / WebGL 不可用时显示，避免白屏） -->
+  <div id="fatal" class="fatal hidden">
+    <div class="fatal-box">
+      <h3 data-i18n="fatal_title">Could not start the game</h3>
+      <p id="fatal-msg"></p>
+      <button class="btn primary" onclick="location.reload()" data-i18n="fatal_reload">Reload</button>
+    </div>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./lib/three.module.js"
+    }
+  }
+  </script>
+
+  <!-- 公共 SDK：必须早于游戏模块加载（提供 window.SDK_CONFIG / window.GameSDK） -->
+  <script src="src/sdk/sdk.config.js"></script>
+  <script src="src/sdk/gamesdk.js"></script>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
